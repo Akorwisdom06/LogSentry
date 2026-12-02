@@ -1,0 +1,9 @@
+[
+    {
+        "detection_time": "2026-12-02 08:16:00",
+        "ip": "203.0.113.25",
+        "username": "admin, root, test, user1",
+        "count": 5,
+        "rule_name": "BRUTE_FORCE_DETECTED"
+    }
+]
